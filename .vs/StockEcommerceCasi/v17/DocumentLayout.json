@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\config\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\config\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\services\\stockupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\services\\stockupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\services\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\services\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\scripts\\testauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\scripts\\testauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|d:\\casiecommerce (3)\\cassinelliecommercestock\\stockecommercecasi\\stockecommercecasi\\models\\stockupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5E3D29-922C-4FD5-B80F-AB660539851E}|StockEcommerceCasi\\StockEcommerceCasi.csproj|solutionrelative:stockecommercecasi\\models\\stockupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StockUpdater.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\StockUpdater.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Services\\StockUpdater.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\StockUpdater.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Services\\StockUpdater.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAnwFQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:16:48.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\LoggerService.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Services\\LoggerService.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\LoggerService.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Services\\LoggerService.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAACYAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:16:41.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StockUpdateRequest.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\models\\StockUpdateRequest.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\models\\StockUpdateRequest.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\models\\StockUpdateRequest.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\models\\StockUpdateRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:16:32.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Program.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Program.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Program.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T05:30:09.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Services\\ApiClient.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Services\\ApiClient.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Services\\ApiClient.cs",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAjwFcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:04:02.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\appsettings.json",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\appsettings.json",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\appsettings.json",
+              "RelativeToolTip": "StockEcommerceCasi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T03:59:46.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AQIAAHwUAAAAAAAAAAAIwIUUAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-13T04:30:26.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseConfig.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Config\\DatabaseConfig.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Config\\DatabaseConfig.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Config\\DatabaseConfig.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Config\\DatabaseConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T05:46:39.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestAuth.cs",
+              "DocumentMoniker": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Scripts\\TestAuth.cs",
+              "RelativeDocumentMoniker": "StockEcommerceCasi\\Scripts\\TestAuth.cs",
+              "ToolTip": "D:\\casiecommerce (3)\\CassinelliEcommerceStock\\StockEcommerceCasi\\StockEcommerceCasi\\Scripts\\TestAuth.cs",
+              "RelativeToolTip": "StockEcommerceCasi\\Scripts\\TestAuth.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAAABwAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:16:49.978Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
